@@ -1,0 +1,102 @@
+@import url(/src/index.css);
+
+.container {
+  width: 1229px;
+  margin: 0 auto;
+}
+
+.boxs {
+  display: flex;
+  gap: 64px;
+  margin-top: 80px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.boxs img {
+  width: 578px;
+  height: 386px;
+}
+
+.boxs span {
+  width: 410px;
+}
+
+.boxs span h2 {
+  font-family: Forum;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 30px;
+  line-height: 40px;
+  letter-spacing: 3%;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+
+.boxs span p {
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin-top: 20px;
+  margin-bottom: 70px;
+}
+
+.boxs span a {
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  text-transform: uppercase;
+  letter-spacing: 3%;
+  color: #4567aa;
+}
+
+.slider {
+  overflow: hidden;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 80px;
+}
+
+.btns span {
+  display: flex;
+  gap: 18px;
+}
+
+.btns span h3 {
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.btns span .active {
+  color: #ff8139;
+}
+
+.btns button {
+  width: 50px;
+  height: 50px;
+  background: #ff8139;
+  color: white;
+  font-size: 24px;
+  border-radius: 50px;
+}
+
+.btns button:active {
+  background-color: transparent;
+  border: 2px solid #ff8139;
+  color: #ff8139;
+}

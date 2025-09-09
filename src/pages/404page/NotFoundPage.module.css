@@ -1,0 +1,57 @@
+@import url(../../index.css);
+
+.container {
+  max-width: 1219px;
+  margin: 0 auto;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title h1 {
+  font-family: Forum;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 350px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #4567aa;
+}
+
+.title p {
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 150%;
+  letter-spacing: 3%;
+  text-align: center;
+  vertical-align: middle;
+  color: #202020;
+  margin-top: 76px;
+}
+
+.title input {
+  width: 400px;
+  margin: 54px auto;
+  padding: 24px;
+  outline: none;
+  color: #4567aa;
+  border: 2px solid #4567aa;
+}
+
+.title input::placeholder {
+  color: #4567aa;
+  font-family: Hind Madurai;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}

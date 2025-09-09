@@ -1,0 +1,32 @@
+@import url(/src/index.css);
+
+.container {
+  max-width: 1229px;
+  margin: 0 auto;
+}
+
+.imgsBox {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 146px;
+}
+
+.imgs {
+  margin-top: 70px;
+}
+
+.learnMore {
+  font-family: Hind Madurai;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  color: #4567aa;
+  width: 1229px;
+  margin: 40px auto;
+}

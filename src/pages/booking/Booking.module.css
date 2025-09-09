@@ -1,0 +1,169 @@
+@import url(/src/index.css);
+
+.container {
+  width: 1229px;
+  margin: 0 auto;
+}
+
+.banner1 {
+  background-image: url(../../shared/images/banner1.png);
+  background-repeat: no-repeat;
+  height: 550px;
+  width: 99.6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.headerText {
+  position: absolute;
+  top: 555px;
+  width: 528px;
+  height: 80px;
+  border-radius: 20px;
+  background-color: #fff;
+  text-align: center;
+  margin-left: 345px;
+}
+
+.headerText h1 {
+  font-family: Forum;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 4%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  padding-top: 28px;
+}
+
+.formWrapper {
+  background-color: #f97316; /* оранжевый фон */
+  padding: 60px 38px;
+  width: 580px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 2px;
+  font-family: Arial, sans-serif;
+  color: white;
+  margin-top: 100px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 3px;
+}
+
+.input {
+  font-family: "Hind Madurai", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.select {
+  font-size: 16px;
+  background: white;
+  color: black;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.button {
+  margin-top: 20px;
+  background-color: #3b5998; /* синий */
+  border: none;
+  padding: 25px;
+  color: white;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+}
+
+.note input {
+  width: 50px;
+}
+
+.note {
+  margin-top: 10px;
+  color: #eee;
+}
+
+.note p {
+  font-family: Montserrat, sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.link {
+  color: #d1d5db;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.error-text {
+  color: #4567aa;
+  margin-top: -1px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.successModal {
+  background-color: #3b5998;
+  color: white;
+  width: 580px;
+  height: 570px;
+  margin: 100px auto;
+  border-radius: 8px;
+  padding: 40px 30px;
+  position: relative;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.successModal img {
+  margin-top: 180px;
+}
+
+.successText {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-top: 30px;
+}
+
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}

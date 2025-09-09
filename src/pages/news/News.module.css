@@ -1,0 +1,10 @@
+@import url(/src/index.css);
+
+.container {
+  width: 1229px;
+  margin: 0 auto;
+}
+
+.headTitle {
+  margin-top: 176px;
+}

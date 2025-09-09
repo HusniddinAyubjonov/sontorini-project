@@ -1,0 +1,27 @@
+.linksui {
+  display: flex;
+  gap: 36px;
+}
+
+.linksui ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.linksui li a {
+  color: #202020;
+  font-family: Forum;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  vertical-align: middle;
+  text-transform: uppercase;
+  transition: ease 0.5s;
+}
+
+.linksui li a:hover {
+  color: #4567AA;
+}
